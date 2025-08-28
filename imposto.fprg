@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="imposto"/>
+        <attribute name="authors" value="livia.groppo"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-28 04:41:01 "/>
+        <attribute name="created" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI4OyIwNDoyMzozMiAiOzMzMTI="/>
+        <attribute name="edited" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA4LTI4OyIwNDo0MTowMSAiOzE7MzQxNg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <declare name="renda, imposto" type="Real" array="False" size=""/>
+            <output expression="&quot;Insira o nome do Contribuinte&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Qual a sua renda?&quot;" newline="True"/>
+            <input variable="renda"/>
+            <assign variable="imposto" expression="renda * 7.5/100"/>
+        </body>
+    </function>
+</flowgorithm>
